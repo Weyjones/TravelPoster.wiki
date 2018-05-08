@@ -43,3 +43,5 @@ function getValue(condition) {
     // value doesn't exist here
 }
 ```
+
+**Question: What's the difference between Var, Let and Const?**
