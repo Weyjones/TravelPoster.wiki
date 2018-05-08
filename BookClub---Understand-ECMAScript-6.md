@@ -1,6 +1,6 @@
 Chapter 1
 
-Question: What is declaration hoisting? explain the following code:
+**Question: What is declaration hoisting? explain the following code:**
 
 ```
 function getValue(condition) {
@@ -21,4 +21,25 @@ function getValue(condition) {
     // value exists here with a value of undefined
 }
 
+```
+**Question: What is Block Scope in ES6? How is it different than function scope in ES5? Explain the following code:**
+
+```
+function getValue(condition) {
+
+    if (condition) {
+        let value = "blue";
+
+        // other code
+
+        return value;
+    } else {
+
+        // value doesn't exist here
+
+        return null;
+    }
+
+    // value doesn't exist here
+}
 ```
