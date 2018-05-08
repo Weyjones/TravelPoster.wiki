@@ -1,4 +1,5 @@
-Chapter 1
+## Chapter 1 Block Bindings
+> use const by default, and only use let when you know a variable’s value needs to change. The rationale is that most variables should not change their value after initialization because unexpected value changes are a source of bugs. 
 
 **Question: What is declaration hoisting? explain the following code:**
 
