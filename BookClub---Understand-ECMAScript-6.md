@@ -2,7 +2,7 @@ Chapter 1
 
 Question: What is declaration hoisting? explain the following code:
 
-``
+```
 function getValue(condition) {
 
     if (condition) {
@@ -21,4 +21,4 @@ function getValue(condition) {
     // value exists here with a value of undefined
 }
 
-``
+```
