@@ -2,7 +2,8 @@ Chapter 1
 
 Question: What is declaration hoisting? explain the following code:
 
-``function getValue(condition) {
+``
+function getValue(condition) {
 
     if (condition) {
         var value = "blue";
@@ -19,4 +20,5 @@ Question: What is declaration hoisting? explain the following code:
 
     // value exists here with a value of undefined
 }
+
 ``
