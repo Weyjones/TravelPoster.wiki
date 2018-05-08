@@ -44,4 +44,8 @@ function getValue(condition) {
 }
 ```
 
-**Question: What's the difference between Var, Let and Const?**
+**Question: What's the difference between Var, Let and Const? How are they different in for-loop?**
+
+**Question: Can an object declared with Const change?**
+
+**Question: Can you use/access a let/const variable BEFORE it is declared?**
